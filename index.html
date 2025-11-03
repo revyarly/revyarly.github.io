@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Link to the main stylesheet. Update path if styles.css is moved. -->
+    <link rel="stylesheet" href="styles.css">
+    <title>Your Name - Portfolio</title>
+</head>
+<body>
+    <!-- Site header / main navigation -->
+    <header class="site-header">
+    <nav>
+        <!-- Consider adding role="navigation" and aria-label for accessibility -->
+        <ul>
+            <li><a href="#home">HOME</a></li>
+            <li><a href="#about">ABOUT</a></li>
+            <li><a href="#projects">PROJECTS</a></li>
+            <li><a href="#contact">CONTACT</a></li>
+        </ul>
+    </nav>
+    </header>
+
+    <!-- Hero section: first impression. Replace placeholder text with your name and tagline -->
+    <section id="home" class="hero">
+    <div class="hero-content">
+        <h1>Your Name</h1>
+        <p>Web Developer & Designer</p>
+        <!-- Anchor scrolls to contact section; can be replaced with a real contact page link -->
+        <a href="#contact" class="btn">Get In Touch</a>
+    </div>
+    </section>
+
+    <!-- About section: add more details and links to resume or social profiles as needed -->
+    <section id="about">
+    <div class="container">
+        <h2>About Me</h2>
+        <div class="about-content">
+            <!-- Replace src with your real profile image. Keep alt text descriptive for accessibility -->
+            <img src="assets/profile-image.jpg" alt="Your Name">
+            <p>Brief description about yourself, your background, and what you do. Highlight your passion and expertise.</p>
+        </div>
+    </div>
+    </section>
+
+    <!-- Projects section: add more project cards and real links to project pages or repos -->
+    <section id="projects">
+    <div class="container">
+        <h2>My Projects</h2>
+        <div class="project-grid">
+            <div class="project-card">
+                <!-- Replace with actual project screenshots and descriptive alt text -->
+                <img src="assets/project-images/project1.jpg" alt="Project 1">
+                <h3>Project Name</h3>
+                <p>Brief project description</p>
+                <!-- Update href to point to the live project or repository -->
+                <a href="#" class="btn-small">View Project</a>
+            </div>
+            <!-- Repeat for more projects -->
+        </div>
+    </div>
+    </section>
+
+    <!-- Contact section: add form action or client-side handling as needed.
+         Consider adding name attributes to inputs and using proper form handling. -->
+    <section id="contact">
+    <div class="container">
+        <h2>Contact Me</h2>
+        <form>
+            <!-- Add name attributes (e.g., name="name", name="email", name="message") if wiring the form -->
+            <input type="text" placeholder="Name" required>
+            <input type="email" placeholder="Email" required>
+            <textarea placeholder="Message" required></textarea>
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+    </div>
+    </section>
+
+    <!-- Footer: update copyright year/name as needed -->
+    <footer>
+        <p>&copy; 2025 Your Name. All rights reserved.</p>
+    </footer>
+</body>
+</html>
