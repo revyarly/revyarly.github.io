@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Projects by Revanth — data science, machine learning, and analytics work.">
+  <title>Projects | Revanth</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">Revanth</a>
+      <nav aria-label="Main">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="projects.html" class="active">Projects</a></li>
+          <li><a href="resume.pdf">Resume</a></li>
+          <li><a href="mailto:you@email.com">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">◐</button>
+        <button class="icon-btn menu-toggle" id="menu-toggle" aria-label="Open menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-header">
+      <div class="container">
+        <h1>Projects</h1>
+        <p>Production ML, analytics systems, and technical writing.</p>
+      </div>
+    </div>
+
+    <section style="padding-top: 0;">
+      <div class="container">
+        <div class="project-category">
+          <h3>Featured Projects</h3>
+          <p class="section-lead">Projects with detailed write-ups. Link each to a GitHub repo or blog post.</p>
+
+          <div class="card-grid card-grid--2">
+            <article class="card" id="churn">
+              <a href="https://github.com/revyarly" class="card-link">
+                <div class="card__title">Customer Churn Prediction</div>
+                <div class="card__description">
+                  XGBoost pipeline with SHAP explainability. Improved recall by 18% and gave retention team actionable segments.
+                </div>
+                <div class="card__tags">
+                  <span class="tag-chip">python</span>
+                  <span class="tag-chip">xgboost</span>
+                  <span class="tag-chip">ml</span>
+                </div>
+              </a>
+            </article>
+
+            <article class="card" id="portfolio">
+              <a href="https://github.com/revyarly/revyarly.github.io" class="card-link">
+                <div class="card__title">This Portfolio Site</div>
+                <div class="card__description">
+                  Static portfolio hosted on GitHub Pages — inspired by clean DS/ML personal sites.
+                </div>
+                <div class="card__tags">
+                  <span class="tag-chip">github pages</span>
+                  <span class="tag-chip">html</span>
+                </div>
+              </a>
+            </article>
+          </div>
+        </div>
+
+        <div class="project-category">
+          <h3>Production ML & Analytics</h3>
+          <div class="project-list">
+            <div class="project-row" id="fraud">
+              <div>
+                <h4><a href="#">Fraud Detection Model</a></h4>
+                <p class="card__description">Real-time scoring with class imbalance handling. 60% precision improvement.</p>
+                <div class="card__tags" style="margin-top: 0.5rem;">
+                  <a href="#" class="tag-chip">anti-fraud</a>
+                  <a href="#" class="tag-chip">production ml</a>
+                </div>
+              </div>
+              <span class="company">Company Name</span>
+            </div>
+
+            <div class="project-row" id="dashboard">
+              <div>
+                <h4><a href="#">Executive Analytics Dashboard</a></h4>
+                <p class="card__description">Self-serve KPI dashboard for weekly leadership reviews.</p>
+                <div class="card__tags" style="margin-top: 0.5rem;">
+                  <a href="#" class="tag-chip">sql</a>
+                  <a href="#" class="tag-chip">visualization</a>
+                </div>
+              </div>
+              <span class="company">Company Name</span>
+            </div>
+
+            <div class="project-row">
+              <div>
+                <h4><a href="#">NLP Support Ticket Classifier</a></h4>
+                <p class="card__description">Topic + sentiment pipeline on 50k tickets. ~30% reduction in manual triage.</p>
+                <div class="card__tags" style="margin-top: 0.5rem;">
+                  <a href="#" class="tag-chip">nlp</a>
+                  <a href="#" class="tag-chip">bert</a>
+                </div>
+              </div>
+              <span class="company">Company Name</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-category">
+          <h3>Tools & Side Projects</h3>
+          <div class="card-grid card-grid--2">
+            <article class="card">
+              <a href="#" class="card-link">
+                <div class="card__title">Experiment Analysis Toolkit</div>
+                <div class="card__description">
+                  Reusable Python module for A/B test power analysis and sequential testing checks.
+                </div>
+                <div class="card__tags">
+                  <span class="tag-chip">python</span>
+                  <span class="tag-chip">statistics</span>
+                </div>
+              </a>
+            </article>
+
+            <article class="card">
+              <a href="#" class="card-link">
+                <div class="card__title">Kaggle Notebooks</div>
+                <div class="card__description">
+                  Public notebooks exploring feature engineering and model ensembling techniques.
+                </div>
+                <div class="card__tags">
+                  <span class="tag-chip">kaggle</span>
+                </div>
+              </a>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>About</h4>
+          <p style="color: var(--text-muted); font-size: 0.9rem;">
+            Data scientist portfolio. Built with GitHub Pages.
+          </p>
+        </div>
+        <div>
+          <h4>Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="resume.pdf">Resume</a></li>
+            <li><a href="mailto:you@email.com">Email</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Social</h4>
+          <ul>
+            <li><a href="https://linkedin.com/in/yourprofile">LinkedIn</a></li>
+            <li><a href="https://github.com/revyarly">GitHub</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        © 2026 Revanth. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

@@ -1,84 +1,272 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- Link to the main stylesheet. Update path if styles.css is moved. -->
-    <link rel="stylesheet" href="styles.css">
-    <title>Your Name - Portfolio</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Revanth Yarlagadda — Data Scientist. Portfolio, projects, and writing on machine learning and analytics.">
+  <title>Revanth Yarlagadda | Data Scientist</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <!-- Site header / main navigation -->
-    <header class="site-header">
-    <nav>
-        <!-- Consider adding role="navigation" and aria-label for accessibility -->
-        <ul>
-            <li><a href="#home">HOME</a></li>
-            <li><a href="#about">ABOUT</a></li>
-            <li><a href="#projects">PROJECTS</a></li>
-            <li><a href="#contact">CONTACT</a></li>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">Revanth Yarlagadda</a>
+      <nav aria-label="Main">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="resume.pdf">Resume</a></li>
+          <li><a href="mailto:revone.yarly@gmail.com">Contact</a></li>
         </ul>
-    </nav>
-    </header>
-
-    <!-- Hero section: first impression. Replace placeholder text with your name and tagline -->
-    <section id="home" class="hero">
-    <div class="hero-content">
-        <h1>Your Name</h1>
-        <p>Web Developer & Designer</p>
-        <!-- Anchor scrolls to contact section; can be replaced with a real contact page link -->
-        <a href="#contact" class="btn">Get In Touch</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">◐</button>
+        <button class="icon-btn menu-toggle" id="menu-toggle" aria-label="Open menu">☰</button>
+      </div>
     </div>
-    </section>
+  </header>
 
-    <!-- About section: add more details and links to resume or social profiles as needed -->
-    <section id="about">
-    <div class="container">
-        <h2>About Me</h2>
-        <div class="about-content">
-            <!-- Replace src with your real profile image. Keep alt text descriptive for accessibility -->
-            <img src="assets/profile-image.jpg" alt="Your Name">
-            <p>Brief description about yourself, your background, and what you do. Highlight your passion and expertise.</p>
+  <main>
+    <!-- Hero / About -->
+    <section class="hero">
+      <div class="container">
+        <h1>Revanth Yarlagadda</h1>
+        <p class="hero-subtitle">Data Scientist · AI · ML · Analytics</p>
+
+        <div class="hero-bio">
+          <p>
+            I'm Revanth Yarlagadda, a Data Scientist specialising in production AI, machine learning and Generative AI solutions that drive measurable commercial
+            impact in financial services. Proven experience delivering end-to-end ML products, advanced customer analytics and NLP-driven
+            insight platforms used by senior stakeholders to inform strategic decisions. Strong track record in building scalable AI systems
+            across cloud environments while establishing best practices for MLOps, model governance and responsible AI.
+          </p>
+          <p>
+            <!-- Replace with your real background -->
+            My background spans finance and e-commerce. I'm especially
+            interested in predictive modeling, NLP, experimentation, MLOps and
+            communicating results clearly to technical and non-technical stakeholders.
+          </p>
         </div>
-    </div>
-    </section>
 
-    <!-- Projects section: add more project cards and real links to project pages or repos -->
-    <section id="projects">
-    <div class="container">
-        <h2>My Projects</h2>
-        <div class="project-grid">
-            <div class="project-card">
-                <!-- Replace with actual project screenshots and descriptive alt text -->
-                <img src="assets/project-images/project1.jpg" alt="Project 1">
-                <h3>Project Name</h3>
-                <p>Brief project description</p>
-                <!-- Update href to point to the live project or repository -->
-                <a href="#" class="btn-small">View Project</a>
-            </div>
-            <!-- Repeat for more projects -->
+        <div class="badges">
+          <!-- Edit these to match your credentials -->
+          <span class="badge">📍 Milton Keynes, UK</span>
+          <span class="badge"><a href="https://www.linkedin.com/in/revanth-yarlagadda/">LinkedIn</a></span>
+          <span class="badge"><a href="https://github.com/revyarly">GitHub</a></span>
+          <span class="badge">Python · SQL · scikit-learn</span>
         </div>
-    </div>
+
+        <div class="contact-strip">
+          <a href="mailto:revone.yarly@gmail.com">revone.yarly@gmail.com</a>
+          <!-- <a href="resume.pdf">Download resume ↓</a> -->
+        </div>
+      </div>
     </section>
 
-    <!-- Contact section: add form action or client-side handling as needed.
-         Consider adding name attributes to inputs and using proper form handling. -->
-    <section id="contact">
+    <!-- Latest writing / projects (horizontal scroll like andlukyane.com) -->
+    <section>
+      <div class="container">
+        <h2>Latest</h2>
+        <p class="section-lead">Recent projects, notebooks, or blog posts. Replace with your own content.</p>
+
+        <div class="card-scroll">
+          <article class="card">
+            <a href="#" class="card-link">
+              <div class="card__meta">Aug 2026</div>
+              <div class="card__title">Customer Churn Prediction</div>
+              <div class="card__description">
+                Built an XGBoost pipeline that improved churn recall by 18% and reduced false positives for a retention team.
+              </div>
+              <div class="card__tags">
+                <span class="tag-chip">ml</span>
+                <span class="tag-chip">classification</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="card">
+            <a href="#" class="card-link">
+              <div class="card__meta">Jul 2026</div>
+              <div class="card__title">A/B Test Analysis Dashboard</div>
+              <div class="card__description">
+                Interactive Streamlit dashboard for experiment monitoring — used by product managers to track lift and significance daily.
+              </div>
+              <div class="card__tags">
+                <span class="tag-chip">analytics</span>
+                <span class="tag-chip">experimentation</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="card">
+            <a href="#" class="card-link">
+              <div class="card__meta">Jun 2026</div>
+              <div class="card__title">NLP Pipeline for Support Tickets</div>
+              <div class="card__description">
+                Topic classification and sentiment scoring on 50k+ tickets — cut manual triage time by ~30%.
+              </div>
+              <div class="card__tags">
+                <span class="tag-chip">nlp</span>
+                <span class="tag-chip">production</span>
+              </div>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured work -->
+    <section>
+      <div class="container">
+        <h2>Featured Work</h2>
+        <p class="section-lead">Highlight 2–4 projects recruiters should read first.</p>
+
+        <div class="card-grid card-grid--2">
+          <article class="card">
+            <a href="projects.html#churn" class="card-link">
+              <div class="card__title">Customer Churn Prediction</div>
+              <div class="card__description">
+                End-to-end ML project: feature store, model selection, and business impact metrics for a subscription product.
+              </div>
+              <div class="card__tags">
+                <span class="tag-chip">python</span>
+                <span class="tag-chip">xgboost</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="card">
+            <a href="projects.html#fraud" class="card-link">
+              <div class="card__title">Fraud Detection Model</div>
+              <div class="card__description">
+                Real-time scoring pipeline with class imbalance handling — 60% precision improvement over baseline rules.
+              </div>
+              <div class="card__tags">
+                <span class="tag-chip">ml</span>
+                <span class="tag-chip">fraud</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="card">
+            <a href="projects.html#dashboard" class="card-link">
+              <div class="card__title">Executive Analytics Dashboard</div>
+              <div class="card__description">
+                Self-serve KPI dashboard connecting SQL warehouse to Looker/Streamlit for leadership reviews.
+              </div>
+              <div class="card__tags">
+                <span class="tag-chip">sql</span>
+                <span class="tag-chip">visualization</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="card">
+            <a href="projects.html#portfolio" class="card-link">
+              <div class="card__title">This Portfolio Site</div>
+              <div class="card__description">
+                Static site on GitHub Pages — HTML, CSS, and a dark mode toggle. Built to showcase projects to recruiters.
+              </div>
+              <div class="card__tags">
+                <span class="tag-chip">github pages</span>
+                <span class="tag-chip">web</span>
+              </div>
+            </a>
+          </article>
+        </div>
+
+        <a href="projects.html" class="see-all">See all projects →</a>
+      </div>
+    </section>
+
+    <!-- Beyond work -->
+    <section>
+      <div class="container">
+        <h2>Beyond Work</h2>
+        <p class="section-lead">Optional — hobbies, side projects, or interests that make you memorable.</p>
+
+        <div class="card-grid card-grid--2">
+          <article class="card">
+            <a href="#" class="card-link">
+              <div class="card__title">Kaggle Competitions</div>
+              <div class="card__description">
+                Notes and learnings from participating in tabular and NLP competitions.
+              </div>
+              <div class="card__tags">
+                <span class="tag-chip">kaggle</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="card">
+            <a href="#" class="card-link">
+              <div class="card__title">Open Source Contributions</div>
+              <div class="card__description">
+                Small fixes and docs PRs to pandas, scikit-learn, or tools you use daily.
+              </div>
+              <div class="card__tags">
+                <span class="tag-chip">oss</span>
+              </div>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fun facts (collapsible) -->
+    <section>
+      <div class="container">
+        <button class="fun-facts-toggle" id="fun-facts-toggle" aria-expanded="false">
+          <span class="chevron">▶</span>
+          Fun facts
+        </button>
+        <div class="fun-facts" id="fun-facts">
+          <ul>
+            <li>I switched into data science from [your previous field]</li>
+            <li>Favorite Python library: pandas (or polars!)</li>
+            <li>I learn best by building side projects and writing about them</li>
+            <li>Currently reading: [book name]</li>
+            <!-- Add more personal touches -->
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
     <div class="container">
-        <h2>Contact Me</h2>
-        <form>
-            <!-- Add name attributes (e.g., name="name", name="email", name="message") if wiring the form -->
-            <input type="text" placeholder="Name" required>
-            <input type="email" placeholder="Email" required>
-            <textarea placeholder="Message" required></textarea>
-            <button type="submit" class="btn">Send Message</button>
-        </form>
+      <div class="footer-grid">
+        <div>
+          <h4>About</h4>
+          <p style="color: var(--text-muted); font-size: 0.9rem;">
+            Data scientist portfolio. Built with GitHub Pages.
+          </p>
+        </div>
+        <div>
+          <h4>Links</h4>
+          <ul>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="resume.pdf">Resume</a></li>
+            <li><a href="mailto:revone.yarly@gmail.com">Email</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Social</h4>
+          <ul>
+            <li><a href="https://www.linkedin.com/in/revanth-yarlagadda/">LinkedIn</a></li>
+            <li><a href="https://github.com/revyarly">GitHub</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+            © 2026 Revanth Yarlagadda.
+      </div>
     </div>
-    </section>
+  </footer>
 
-    <!-- Footer: update copyright year/name as needed -->
-    <footer>
-        <p>&copy; 2025 Your Name. All rights reserved.</p>
-    </footer>
+  <script src="main.js"></script>
 </body>
 </html>
