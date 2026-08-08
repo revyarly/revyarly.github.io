@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Get in touch with Revanth Yarlagadda — data scientist open to recruiting, collaboration, and mentoring.">
+  <title>Get in Touch | Revanth Yarlagadda</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">Revanth Yarlagadda</a>
+      <nav aria-label="Main">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <!-- <li><a href="career.html">Career</a></li> -->
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">◐</button>
+        <button class="icon-btn menu-toggle" id="menu-toggle" aria-label="Open menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-header">
+      <div class="container">
+        <h1>Get in Touch</h1>
+        <p class="contact-intro">
+          Open to recruiting inquiries, project discussions, and connecting over interesting data and AI problems. Drop me a line.
+        </p>
+
+        <div class="badges contact-badges">
+          <span class="badge">Recruiting inquiries</span>
+          <span class="badge">Project collaboration</span>
+          <span class="badge">Mentoring</span>
+          <span class="badge">Data science questions</span>
+        </div>
+
+        <p class="contact-linkedin-note">
+          For quick professional inquiries, feel free to reach out on
+          <a href="https://www.linkedin.com/in/revanth-yarlagadda/">LinkedIn</a> instead.
+        </p>
+      </div>
+    </div>
+
+    <section class="contact-section">
+      <div class="container">
+        <hr class="contact-divider">
+
+        <form class="contact-form" action="https://formsubmit.co/revone.yarly@gmail.com" method="POST">
+          <input type="hidden" name="_subject" value="New message from portfolio contact form">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_next" value="https://revyarly.github.io/contact.html?sent=true">
+
+          <div id="form-success" class="form-success" hidden>
+            Thanks for your message — I'll get back to you within a few days.
+          </div>
+          <div class="form-group">
+            <label for="name">Name <span class="required">*</span></label>
+            <input type="text" id="name" name="name" required autocomplete="name">
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address <span class="required">*</span></label>
+            <input type="email" id="email" name="email" required autocomplete="email">
+          </div>
+
+          <div class="form-group">
+            <label for="topic">What's this about?</label>
+            <select id="topic" name="topic">
+              <option value="">Select a topic (optional)</option>
+              <option value="resume">Get resume</option>
+              <option value="recruiting">Recruiting or job opportunity</option>
+              <option value="mentoring">Mentoring</option>
+              <option value="collaboration">Collaboration or project</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message <span class="required">*</span></label>
+            <textarea id="message" name="message" rows="6" required></textarea>
+          </div>
+
+          <button type="submit" class="btn-submit">Send message</button>
+
+          <p class="contact-response-note">I typically respond within a few days.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>About</h4>
+          <p style="color: var(--text-muted); font-size: 0.9rem;">
+            Data Scientist & AI Engineer focused on turning complex models into reliable, production-scale intelligence.
+          </p>
+        </div>
+        <div>
+          <h4>Links</h4>
+          <ul>
+            <li><a href="projects.html">Projects</a></li>
+            <!-- <li><a href="career.html">Career</a></li> -->
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Social</h4>
+          <ul>
+            <li><a href="https://www.linkedin.com/in/revanth-yarlagadda/">LinkedIn</a></li>
+            <li><a href="https://github.com/revyarly">GitHub</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        © 2026 Revanth Yarlagadda.
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    if (params.get("sent") === "true") {
+      document.getElementById("form-success").hidden = false;
+    }
+    const topic = params.get("topic");
+    if (topic) {
+      const topicSelect = document.getElementById("topic");
+      const option = topicSelect.querySelector('option[value="' + topic + '"]');
+      if (option) {
+        topicSelect.value = topic;
+      }
+    }
+  </script>
+</body>
+</html>

@@ -514,6 +514,227 @@ a.tag-chip:hover {
   font-weight: 500;
 }
 
+/* ===== Contact page ===== */
+.contact-intro {
+  color: var(--text-muted);
+  margin-top: 0.75rem;
+  max-width: 560px;
+  line-height: 1.65;
+}
+
+.contact-badges {
+  margin-top: 1.5rem;
+}
+
+.contact-linkedin-note {
+  margin-top: 1.25rem;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.contact-section {
+  padding-top: 0;
+  padding-bottom: 4rem;
+}
+
+.contact-divider {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin-bottom: 2rem;
+}
+
+.contact-form {
+  max-width: 560px;
+}
+
+.form-group {
+  margin-bottom: 1.25rem;
+}
+
+.form-group label {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 500;
+  margin-bottom: 0.4rem;
+  color: var(--text);
+}
+
+.required {
+  color: var(--accent);
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  width: 100%;
+  padding: 0.65rem 0.85rem;
+  font: inherit;
+  font-size: 0.95rem;
+  color: var(--text);
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+[data-theme="dark"] .contact-form input:focus,
+[data-theme="dark"] .contact-form select:focus,
+[data-theme="dark"] .contact-form textarea:focus {
+  box-shadow: 0 0 0 3px rgba(96, 165, 250, 0.2);
+}
+
+.contact-form textarea {
+  resize: vertical;
+  min-height: 140px;
+}
+
+.btn-submit {
+  display: inline-block;
+  padding: 0.7rem 1.5rem;
+  font: inherit;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #fff;
+  background: var(--accent);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-submit:hover {
+  background: var(--accent-hover);
+}
+
+.contact-response-note {
+  margin-top: 1rem;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.form-success {
+  padding: 0.85rem 1rem;
+  margin-bottom: 1.25rem;
+  border-radius: 8px;
+  background: rgba(37, 99, 235, 0.1);
+  border: 1px solid var(--accent);
+  color: var(--text);
+  font-size: 0.9rem;
+}
+
+/* ===== Career page ===== */
+.career-section {
+  padding-top: 0;
+  padding-bottom: 4rem;
+}
+
+.career-current {
+  margin-bottom: 2.5rem;
+}
+
+.career-current h2 {
+  font-size: 1.35rem;
+  margin-bottom: 0.35rem;
+}
+
+.career-current-role {
+  color: var(--text-muted);
+  font-size: 1.05rem;
+  margin-bottom: 1.25rem;
+}
+
+.btn-get-resume {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.65rem 1.15rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--text);
+  background: var(--bg-alt);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  transition: border-color 0.2s, box-shadow 0.2s, transform 0.2s;
+}
+
+.btn-get-resume:hover {
+  border-color: var(--accent);
+  box-shadow: 0 4px 16px var(--shadow);
+  transform: translateY(-1px);
+  color: var(--accent);
+}
+
+.career-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.career-entry {
+  padding: 1.5rem 0;
+  border-top: 1px solid var(--border);
+}
+
+.career-entry:first-child {
+  border-top: none;
+  padding-top: 0;
+}
+
+.career-entry__header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.35rem;
+}
+
+.career-entry__header h3 {
+  font-size: 1.15rem;
+}
+
+.career-entry__dates {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.career-entry__title {
+  font-weight: 500;
+  color: var(--text-muted);
+  margin-bottom: 1rem;
+}
+
+.career-entry__team {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+  margin: 1rem 0 0.5rem;
+}
+
+.career-entry__list {
+  margin-left: 1.25rem;
+  color: var(--text);
+}
+
+.career-entry__list li {
+  margin-bottom: 0.45rem;
+  font-size: 0.95rem;
+}
+
+.career-entry .card__tags {
+  margin-top: 1rem;
+}
+
 /* ===== Mobile nav ===== */
 @media (max-width: 640px) {
   .menu-toggle {
@@ -540,4 +761,48 @@ a.tag-chip:hover {
   .site-header {
     position: relative;
   }
+}
+
+.card__role {
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--text-heading, #111827);
+  margin-top: 0.25rem;
+}
+
+.card__meta {
+  font-size: 0.85rem;
+  color: var(--text-muted, #6b7280);
+  margin-top: 0.25rem;
+  margin-bottom: 0.75rem;
+}
+
+.card__meta span {
+  display: inline-block;
+}
+
+.card__description ul {
+  list-style-type: disc;
+  margin-left: 1.25rem;
+  padding-left: 1rem;
+}
+
+.card__description li {
+  margin-bottom: 0.25rem;
+}
+
+/* Container badge alignment */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px; /* Space between icon/emoji and text */
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Control SVG Icon Size Here */
+.badge-icon {
+  width: 22px;  /* Increase or decrease size here (e.g., 20px, 22px, 24px) */
+  height: 22px;
+  flex-shrink: 0; /* Prevents icon from shrinking on small screens */
 }

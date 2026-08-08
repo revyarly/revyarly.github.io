@@ -13,13 +13,13 @@
 <body>
   <header class="site-header">
     <div class="header-inner">
-      <a href="index.html" class="logo">Revanth</a>
+      <a href="index.html" class="logo">Revanth Yarlagadda</a>
       <nav aria-label="Main">
         <ul class="nav-links" id="nav-links">
           <li><a href="index.html">Home</a></li>
           <li><a href="projects.html" class="active">Projects</a></li>
-          <li><a href="resume.pdf">Resume</a></li>
-          <li><a href="mailto:you@email.com">Contact</a></li>
+          <!-- <li><a href="career.html">Career</a></li> -->
+          <li><a href="contact.html">Contact</a></li>
         </ul>
       </nav>
       <div class="header-actions">
@@ -33,32 +33,45 @@
     <div class="page-header">
       <div class="container">
         <h1>Projects</h1>
-        <p>Production ML, analytics systems, and technical writing.</p>
+        <!-- <p></p> -->
       </div>
     </div>
 
     <section style="padding-top: 0;">
       <div class="container">
         <div class="project-category">
-          <h3>Featured Projects</h3>
-          <p class="section-lead">Projects with detailed write-ups. Link each to a GitHub repo or blog post.</p>
+          <h3>GenAI & Multi-Agent Systems</h3>
 
           <div class="card-grid card-grid--2">
             <article class="card" id="churn">
-              <a href="https://github.com/revyarly" class="card-link">
-                <div class="card__title">Customer Churn Prediction</div>
+              <a href="https://github.com/revyarly/multi-agent-assistant" class="card-link">
+                <div class="card__title">Multi-Agent AI Research Assistant</div>
                 <div class="card__description">
-                  XGBoost pipeline with SHAP explainability. Improved recall by 18% and gave retention team actionable segments.
+                  Architected a zero-cloud, fully local multi-agent system orchestrating four specialized LLMs via Ollama on Apple Silicon, showcasing production-grade agent patterns and multi-model coordination.
                 </div>
                 <div class="card__tags">
-                  <span class="tag-chip">python</span>
-                  <span class="tag-chip">xgboost</span>
-                  <span class="tag-chip">ml</span>
+                  <a href="#" class="tag-chip">Agentic AI</a>
+                  <a href="#" class="tag-chip">Local LLMs</a>
+                  <a href="#" class="tag-chip">Multi-Model Systems</a>
                 </div>
               </a>
             </article>
 
-            <article class="card" id="portfolio">
+            <article class="card" id="churn">
+              <a href="https://github.com/revyarly/arxiv-rag-assistant" class="card-link">
+                <div class="card__title">Finance & AI/ML Research RAG Pipeline</div>
+                <div class="card__description">
+                  Built a local RAG pipeline processing 100+ arXiv papers on Apple M4 hardware, optimizing document parsing and vector search for domain-specific financial research retrieval.
+                </div>
+                <div class="card__tags">
+                  <a href="#" class="tag-chip">RAG</a>
+                  <a href="#" class="tag-chip">Vector Search</a>
+                  <a href="#" class="tag-chip">Financial AI</a>
+                </div>
+              </a>
+            </article>
+
+            <!-- <article class="card" id="portfolio">
               <a href="https://github.com/revyarly/revyarly.github.io" class="card-link">
                 <div class="card__title">This Portfolio Site</div>
                 <div class="card__description">
@@ -69,75 +82,109 @@
                   <span class="tag-chip">html</span>
                 </div>
               </a>
-            </article>
+            </article> -->
           </div>
         </div>
 
         <div class="project-category">
-          <h3>Production ML & Analytics</h3>
+          <h3>Deep Learning & Systems Optimization</h3>
           <div class="project-list">
             <div class="project-row" id="fraud">
               <div>
-                <h4><a href="#">Fraud Detection Model</a></h4>
-                <p class="card__description">Real-time scoring with class imbalance handling. 60% precision improvement.</p>
+                <h4><a href="https://github.com/revyarly/Semantic-Segmentation-Using-Pixel-Transposed-CNN">Semantic Segmentation via Pixel-Transposed CNN</a></h4>
+                <p class="card__description">Implemented a custom Pixel-Transposed Convolutional Neural Network (Pixel TCN) architecture specifically designed to eliminate deconvolutional checkerboard artifacts in dense feature maps.</p>
                 <div class="card__tags" style="margin-top: 0.5rem;">
-                  <a href="#" class="tag-chip">anti-fraud</a>
-                  <a href="#" class="tag-chip">production ml</a>
+                  <a href="#" class="tag-chip">Copmuter Vision</a>
+                  <a href="#" class="tag-chip">CNN Architecture</a>
+                  <a href="#" class="tag-chip">Semantic Segmentation</a>
                 </div>
               </div>
-              <span class="company">Company Name</span>
+              <!-- <span class="company">Company Name</span> -->
             </div>
 
             <div class="project-row" id="dashboard">
               <div>
-                <h4><a href="#">Executive Analytics Dashboard</a></h4>
-                <p class="card__description">Self-serve KPI dashboard for weekly leadership reviews.</p>
+                <h4><a href="https://github.com/revyarly/Traffic-Sign-Detection-and-Recognition">Real-Time Embedded Traffic Sign Detection</a></h4>
+                <p class="card__description">Built a custom, lightweight CNN and frame-processing video pipeline to execute multi-class object detection at 10–18 FPS on low-power, non-GPU hardware.</p>
                 <div class="card__tags" style="margin-top: 0.5rem;">
-                  <a href="#" class="tag-chip">sql</a>
-                  <a href="#" class="tag-chip">visualization</a>
+                  <a href="#" class="tag-chip">Edge AI</a>
+                  <a href="#" class="tag-chip">Object Detection</a>
+                  <a href="#" class="tag-chip">Embedded Systems</a>
                 </div>
               </div>
-              <span class="company">Company Name</span>
+              <!-- <span class="company">Company Name</span> -->
             </div>
 
             <div class="project-row">
               <div>
-                <h4><a href="#">NLP Support Ticket Classifier</a></h4>
-                <p class="card__description">Topic + sentiment pipeline on 50k tickets. ~30% reduction in manual triage.</p>
+                <h4><a href="https://github.com/revyarly/Vehicle-Detection-YOLOv3">Edge Vehicle Detection with YOLOv3-Tiny</a></h4>
+                <p class="card__description">Optimized a CPU-bound YOLOv3-tiny inference pipeline using delayed downsampling to achieve low-latency object detection on ARM-based single-board computers.</p>
                 <div class="card__tags" style="margin-top: 0.5rem;">
-                  <a href="#" class="tag-chip">nlp</a>
-                  <a href="#" class="tag-chip">bert</a>
+                  <a href="#" class="tag-chip">YOLOv3</a>
+                  <a href="#" class="tag-chip">Model Optimization</a>
+                  <a href="#" class="tag-chip">ARM Architecture</a>
                 </div>
               </div>
-              <span class="company">Company Name</span>
+              <!-- <span class="company">Company Name</span> -->
             </div>
           </div>
         </div>
 
         <div class="project-category">
-          <h3>Tools & Side Projects</h3>
+          <h3>Foundational ML</h3>
           <div class="card-grid card-grid--2">
             <article class="card">
-              <a href="#" class="card-link">
-                <div class="card__title">Experiment Analysis Toolkit</div>
+              <a href="https://github.com/revyarly/Covid-19-Future-Forecasting" class="card-link">
+                <div class="card__title">Airport Queue & Capacity Planning Optimization</div>
                 <div class="card__description">
-                  Reusable Python module for A/B test power analysis and sequential testing checks.
+                  Developed an operational queue optimization model using lane capacity planning and tray processing rate dynamics to reduce throughput bottlenecks.
                 </div>
-                <div class="card__tags">
-                  <span class="tag-chip">python</span>
-                  <span class="tag-chip">statistics</span>
+                <div class="card__tags" style="margin-top: 0.5rem;">
+                  <a href="#" class="tag-chip">Operations</a>
+                  <a href="#" class="tag-chip">Capacity Planning</a>
+                  <a href="#" class="tag-chip">Forecasting</a>
                 </div>
               </a>
             </article>
 
             <article class="card">
-              <a href="#" class="card-link">
-                <div class="card__title">Kaggle Notebooks</div>
+              <a href="https://github.com/revyarly/Covid-19-Future-Forecasting" class="card-link">
+                <div class="card__title">Predictive Time-Series COVID-19 Forecasting</div>
                 <div class="card__description">
-                  Public notebooks exploring feature engineering and model ensembling techniques.
+                  Implemented multi-step time-series forecasting models to predict disease propagation, hospitalization rates, and recovery trajectories for resource allocation.
                 </div>
-                <div class="card__tags">
-                  <span class="tag-chip">kaggle</span>
+                <div class="card__tags" style="margin-top: 0.5rem;">
+                  <a href="#" class="tag-chip">Time-Series</a>
+                  <a href="#" class="tag-chip">Predictive Modeling</a>
+                  <a href="#" class="tag-chip">Forecasting</a>
+                </div>
+              </a>
+            </article>
+
+            <article class="card">
+              <a href="https://github.com/revyarly/Rental-Bike-Prediction" class="card-link">
+                <div class="card__title">Hourly Transit Demand Prediction</div>
+                <div class="card__description">
+                  Built and tuned end-to-end regression pipelines to predict hourly rental bike demand using multi-variate environmental and temporal features.
+                </div>
+                <div class="card__tags" style="margin-top: 0.5rem;">
+                  <a href="#" class="tag-chip">Feature Engineering</a>
+                  <a href="#" class="tag-chip">Regression</a>
+                  <a href="#" class="tag-chip">HP Tuning</a>
+                </div>
+              </a>
+            </article>
+
+            <article class="card">
+              <a href="https://github.com/revyarly/Airlines-Customer-Satisfaction-KNN-Analysis" class="card-link">
+                <div class="card__title">Airline Customer Satisfaction KNN Classifier</div>
+                <div class="card__description">
+                  Applied supervised KNN classification with feature engineering and hyperparameter tuning to model passenger satisfaction drivers.
+                </div>
+                <div class="card__tags" style="margin-top: 0.5rem;">
+                  <a href="#" class="tag-chip">Classification</a>
+                  <a href="#" class="tag-chip">KNN</a>
+                  <a href="#" class="tag-chip">Customer Analytics</a>
                 </div>
               </a>
             </article>
@@ -153,15 +200,15 @@
         <div>
           <h4>About</h4>
           <p style="color: var(--text-muted); font-size: 0.9rem;">
-            Data scientist portfolio. Built with GitHub Pages.
+            Data Scientist & AI Engineer focused on turning complex models into reliable, production-scale intelligence.
           </p>
         </div>
         <div>
           <h4>Links</h4>
           <ul>
             <li><a href="index.html">Home</a></li>
-            <li><a href="resume.pdf">Resume</a></li>
-            <li><a href="mailto:you@email.com">Email</a></li>
+            <!-- <li><a href="career.html">Career</a></li> -->
+            <li><a href="contact.html">Contact</a></li>
           </ul>
         </div>
         <div>
